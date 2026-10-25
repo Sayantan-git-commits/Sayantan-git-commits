@@ -63,6 +63,16 @@ Computer Science & Machine Learning Engineer specializing in **Deep Learning, Me
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h4><a href="https://github.com/Sayantan-git-commits/shared-ai-context-runtime">Shared AI Context Runtime (ctx)</a></h4>
+      <p>Production cross-client context and handoff engine for Claude Code, Cursor, and Antigravity. Features transactional PostgreSQL persistence, TOON token-efficient serialization, fail-closed auth, and MCP protocol integration.</p>
+      <p>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Model_Context_Protocol-4F46E5?style=flat-square" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/Sayantan-git-commits/Attention-Enhanced-U-Net-for-Robust-Medical-Image-Segmentation">Attention-Enhanced Medical Segmentation</a></h4>
       <p>Novel medical image segmentation architecture incorporating attention gates to focus on lesion boundaries, suppress background noise, and dynamically weight skip connection features.</p>
       <p>
