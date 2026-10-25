@@ -81,6 +81,8 @@ Computer Science & Machine Learning Engineer specializing in **Deep Learning, Me
         <img src="https://img.shields.io/badge/Deep_Learning-FF6F00?style=flat-square" />
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/AM-Portfolio/asrax-lead-intelligence">ASRAX Lead Intelligence Platform</a></h4>
       <p>Multi-channel intent intelligence platform with automated harvest pipelines, LLM qualification scoring, and responsive Flutter analytics UI.</p>
@@ -90,8 +92,6 @@ Computer Science & Machine Learning Engineer specializing in **Deep Learning, Me
         <img src="https://img.shields.io/badge/Python_3.13-3776AB?style=flat-square&logo=python&logoColor=white" />
       </p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Sayantan-git-commits/trustworthy-fact-checking-pipeline">Trustworthy Fact-Checking Pipeline</a></h4>
       <p>Automated fact verification pipeline employing NLP claim extraction, evidence retrieval, and claim stance classification.</p>
@@ -101,12 +101,23 @@ Computer Science & Machine Learning Engineer specializing in **Deep Learning, Me
         <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
       </p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Sayantan-git-commits/Automatic-Resume-Screening">Automated Resume Screening Engine</a></h4>
       <p>Intelligent resume evaluation pipeline that matches candidate experience against job requisitions using semantic similarity and automated notifications.</p>
       <p>
         <img src="https://img.shields.io/badge/Information_Extraction-2563EB?style=flat-square" />
         <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/Sayantan-git-commits/My-Portfolio">Personal Engineering Portfolio</a></h4>
+      <p>Interactive, high-performance portfolio application showcasing engineering case studies, live demonstrations, and technical accomplishments.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Live_Demo-4F46E5?style=flat-square&logo=vercel&logoColor=white" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/UI%2FUX-EC4899?style=flat-square" />
       </p>
     </td>
   </tr>
