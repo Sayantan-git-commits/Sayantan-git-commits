@@ -1,0 +1,31 @@
+name: Grow the culture
+
+# Redraws the petri dish on the profile from the last year of contributions.
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Draw the dish
+        run: python3 tools/culture.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Save it if it changed
+        run: |
+          git add assets/culture-dark.svg assets/culture-light.svg
+          if git diff --cached --quiet; then
+            echo "No change today."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Grow the culture"
+            git push
+          fi
